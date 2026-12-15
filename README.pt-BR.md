@@ -1,6 +1,6 @@
 <div align="center">
 
-# TAbelha Quick Run
+# DMS Fish Run
 
 [English](README.md) · **Português**
 
@@ -54,7 +54,7 @@ entrega o comando final pro `fish -lc`.
 ## Instalação
 
 ```bash
-git clone https://github.com/TAbelhaDev/tabelhaquickrun.git \
+git clone https://github.com/ianptkcs/dms-fish-run.git \
     ~/.config/DankMaterialShell/plugins/quickRun
 dms ipc call plugin-scan scan
 dms ipc call plugins enable quickRun

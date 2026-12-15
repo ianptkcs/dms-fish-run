@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Renamed the project from TAbelhaQuickRun to DMS Fish Run and moved it to
+  `ianptkcs/dms-fish-run`. The plugin id is still `quickRun`, so existing
+  installs and settings keep working.
+
 ### Fixed
 
 - The literal "Run: <text>" entry now always sorts first, by marking it
